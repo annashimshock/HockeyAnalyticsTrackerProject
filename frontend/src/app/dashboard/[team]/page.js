@@ -348,6 +348,34 @@ export default function Dashboard() {
                 />
             )}
 
+            <div style={{
+                maxWidth: '1000px',
+                margin: '0 auto 16px',
+                display: 'flex',
+                justifyContent: 'flex-end',
+            }}>
+                <button
+                    onClick={() => router.push('/teams')}
+                    style={{
+                        display: 'inline-flex',
+                        alignItems: 'center',
+                        gap: '6px',
+                        background: `${team.primary}22`,
+                        color: team.secondary,
+                        border: `1px solid ${team.primary}`,
+                        borderRadius: '6px',
+                        padding: '8px 12px',
+                        fontSize: '0.85rem',
+                        fontWeight: '600',
+                        cursor: 'pointer',
+                        transition: 'all 0.2s ease',
+                    }}
+                >
+                    <span>←</span>
+                    Back to Standings
+                </button>
+            </div>
+
             {loading ? (
                 <div
                     style={{
