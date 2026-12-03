@@ -101,7 +101,7 @@ export default function TeamsPage() {
                                                     <th>GP</th>
                                                     <th>W</th>
                                                     <th>L</th>
-                                                    <th>OT</th>
+                                                    <th>OTL</th>
                                                     <th>PTS</th>
                                                 </tr>
                                             </thead>
