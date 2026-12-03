@@ -1,0 +1,139 @@
+.page {
+    min-height: 100vh;
+    background: #111820;
+    color: #f2f5f7;
+    padding: 60px 6%;
+}
+
+.header {
+    margin-bottom: 55px;
+}
+
+.eyebrow {
+    color: #e87532;
+    font-size: 0.8rem;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.header h1 {
+    font-size: clamp(2.5rem, 5vw, 4rem);
+    margin: 10px 0;
+}
+
+.header p:last-child {
+    color: #a9b5c0;
+}
+
+.conference {
+    margin-bottom: 60px;
+}
+
+.conference h2 {
+    font-size: 1.8rem;
+    border-bottom: 2px solid #e87532;
+    padding-bottom: 15px;
+    margin-bottom: 25px;
+}
+
+
+.divisionGrid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 30px;
+}
+
+.division {
+    background: #1a2530;
+    border: 1px solid #303d49;
+    border-radius: 12px;
+    padding: 20px;
+    min-width: 0;
+}
+
+.division h3 {
+    font-size: 1.2rem;
+    margin: 0 0 20px;
+}
+
+.tableWrapper {
+    overflow-x: auto;
+}
+
+.division table {
+    width: 100%;
+    border-collapse: collapse;
+    text-align: center;
+    font-size: 0.85rem;
+}
+
+.division th {
+    color: #a9b5c0;
+    font-size: 0.7rem;
+    padding: 10px 5px;
+    border-bottom: 1px solid #394653;
+}
+
+.division td {
+    padding: 12px 5px;
+    border-bottom: 1px solid #303d49;
+}
+
+.teamRow {
+    cursor: pointer;
+    transition: background 0.2s ease;
+}
+
+
+.teamRow:hover {
+    background: #293744;
+}
+
+.teamInfo {
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    text-align: left;
+    white-space: nowrap;
+    font-weight: 600;
+}
+
+.teamInfo img {
+    width: 30px;
+    height: 30px;
+    object-fit: contain;
+}
+
+.points {
+    font-weight: 800;
+    color: #e87532;
+}
+
+@media (max-width: 900px) {
+    .divisionGrid {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 600px) {
+    .page {
+        padding: 35px 4%;
+    }
+
+    .division {
+        padding: 12px;
+    }
+
+    .division table {
+        font-size: 0.75rem;
+    }
+
+    .teamInfo {
+        gap: 5px;
+    }
+
+    .teamInfo img {
+        width: 24px;
+        height: 24px;
+    }
+}

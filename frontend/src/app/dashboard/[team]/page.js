@@ -265,7 +265,9 @@ export default function Dashboard() {
     const buttonStyle = (isActive) => ({
         padding: '10px 16px',
         borderRadius: '8px',
-        border: `1px solid ${isActive ? theme.primary : theme.border}`,
+        borderTop: `1px solid ${isActive ? theme.primary : theme.border}`,
+        borderLeft: `1px solid ${isActive ? theme.primary : theme.border}`,
+        borderRight: `1px solid ${isActive ? theme.primary : theme.border}`,
         borderBottom: isActive
             ? `3px solid ${theme.secondary}`
             : `1px solid ${theme.border}`,
