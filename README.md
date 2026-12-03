@@ -57,12 +57,19 @@ The dashboard filters for completed regular-season games and uses the home and a
 ## Technology Stack
 
 | Layer | Technologies |
+
 | Frontend | Next.js 16, React 19, JavaScript |
+
 | Backend | Node.js, Express 5 |
+
 | API Integration | NHL Public Web API, Fetch API |
+
 | Styling | CSS, CSS Modules, inline React styles |
+
 | Deployment | Vercel (frontend), Render (backend) |
+
 | Development and Version Control | npm, Git, GitHub |
+
 | Container Configuration | Docker, Docker Compose |
 
 ## Application Architecture
@@ -77,20 +84,27 @@ The application separates presentation, application routing, and external data r
 ### Main Application Routes
 
 | Route | Description |
+
 | `/` | Landing page |
+
 | `/teams` | League standings and team selection |
+
 | `/dashboard/[team]` | Team-specific dashboard, such as `/dashboard/SEA` |
 
 ### Backend Endpoints
 
 | Endpoint | Description |
+
 | `GET /api/standings` | Retrieves current NHL standings |
+
 | `GET /api/teams/:teamAbbrev` | Retrieves the season schedule for a valid NHL team abbreviation |
 
 ### Frontend API Routes
 
 | Endpoint | Description |
+
 | `GET /api/standings` | Forwards the standings request to the Express backend |
+
 | `GET /api/teams/[team]` | Forwards a selected team's schedule request to the Express backend |
 
 The frontend API routes use `BACKEND_URL` to locate the Express server. This allows the same frontend code to communicate with a local backend during development and a deployed backend in production.
