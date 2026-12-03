@@ -47,6 +47,28 @@ app.get('/api/teams/:teamAbbrev', async (req, res) => {
     }
 });
 
+app.get('/api/standings', async (req, res) => {
+    try {
+        const response = await fetch(
+            'https://api-web.nhle.com/v1/standings/now'
+        );
+
+        if(!response.ok) {
+            throw new Error(`NHL API returned status ${response.status}`);
+        }
+
+        const nhlData = await response.json();
+
+        res.json(nhlData);
+    } catch (error) {
+        console.error('Error fetching NHL standings:', error.message);
+        res.status(500).json({
+            error: 'Internal Server Error', 
+            details: error.message 
+        });
+    }
+});
+
 app.listen(PORT, "0.0.0.0", () => {
     console.log(`Backend running live on http://localhost:${PORT}`);
 });
