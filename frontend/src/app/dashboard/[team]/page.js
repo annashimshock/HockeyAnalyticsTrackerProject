@@ -361,7 +361,7 @@ export default function Dashboard() {
                         alignItems: 'center',
                         gap: '6px',
                         background: `${team.primary}22`,
-                        color: team.secondary,
+                        color: #ffffff,
                         border: `1px solid ${team.primary}`,
                         borderRadius: '6px',
                         padding: '8px 12px',
