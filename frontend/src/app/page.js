@@ -24,7 +24,7 @@ export default function Home() {
                     and upcoming games. Stay tuned for more features to come!
                 </p>
 
-                <Link href = "/dashboard" className = "cta">
+                <Link href = "/teams" className = "cta">
                     Explore the Dashboard
                 </Link>
             </section>
